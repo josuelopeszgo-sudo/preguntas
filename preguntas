@@ -1,0 +1,10 @@
+#presentacion
+print("hola")
+#preguntas
+e = input("¿como te llamas?\n")
+tpe = input("¿cuantos años tienes?\n")
+ased = input("¿donde naciste?\n")
+#mostrar respuestas
+print(e)
+print(tpe)
+print(ased)
